@@ -237,8 +237,8 @@ const linkData = [
         url: 'https://claude.ai/new'
       },
       {
-        name: 'icm9',
-        url: 'https://icmp9.com/user/dashboard'
+        name: '谷歌',
+        url: 'https://www.google.com.hk'
       },
       {
         name: 'freec',
