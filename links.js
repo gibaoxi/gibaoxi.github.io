@@ -197,10 +197,6 @@ const linkData = [
         url: 'https://mail.google.com/mail/mu/mp/755/#tl/priority/%5Esmartlabel_personal'
       },
       {
-        name: 'DCI',
-        url: 'https://cloud.duckyci.com/compute/instances'
-      },
-      {
         name: 'serv00',
         url: 'https://www.serv00.com/offer/create_new_account'
       },
@@ -257,10 +253,6 @@ const linkData = [
         url: 'https://fofa.info/f_login'
       },
       {
-        name: '临时',
-        url: 'https://www.linshiguge.com/'
-      },
-      {
         name: 'wasmer',
         url: 'https://wasmer.io/gibaoxi?tab=apps'
       },
@@ -275,6 +267,14 @@ const linkData = [
       {
         name: 'de2',
         url: 'https://client.falixnodes.net/server/2791368/console'
+      },
+      {
+        name: '临时',
+        url: 'https://22.do/zh/temporary-outlook'
+      },
+      {
+        name: 'Pixiv',
+        url: 'https://www.pixiv.net/discovery'
       }
     ]
   },

@@ -133,10 +133,6 @@ const linkData = [
         url: 'https://gemini.google.com/'
       },
       {
-        name: '谷歌',
-        url: 'https://www.google.com/'
-      },
-      {
         name: 'github',
         url: 'https://github.com/'
       },
@@ -159,10 +155,6 @@ const linkData = [
       {
         name: 'desec',
         url: 'https://desec.io/domains'
-      },
-      {
-        name: 'Pixiv',
-        url: 'https://www.pixiv.net/discovery'
       },
       {
         name: 'OpenAI',
@@ -205,10 +197,6 @@ const linkData = [
         url: 'https://mail.google.com/mail/mu/mp/755/#tl/priority/%5Esmartlabel_personal'
       },
       {
-        name: 'DCI',
-        url: 'https://cloud.duckyci.com/compute/instances'
-      },
-      {
         name: 'serv00',
         url: 'https://www.serv00.com/offer/create_new_account'
       },
@@ -245,8 +233,8 @@ const linkData = [
         url: 'https://claude.ai/new'
       },
       {
-        name: 'icm9',
-        url: 'https://icmp9.com/user/dashboard'
+        name: '谷歌',
+        url: 'https://www.google.com.hk'
       },
       {
         name: 'freec',
@@ -265,10 +253,6 @@ const linkData = [
         url: 'https://fofa.info/f_login'
       },
       {
-        name: '临时',
-        url: 'https://www.linshiguge.com/'
-      },
-      {
         name: 'wasmer',
         url: 'https://wasmer.io/gibaoxi?tab=apps'
       },
@@ -283,6 +267,10 @@ const linkData = [
       {
         name: 'de2',
         url: 'https://client.falixnodes.net/server/2791368/console'
+      },
+      {
+        name: '临时',
+        url: 'https://22.do/zh/temporary-outlook'
       }
     ]
   },
