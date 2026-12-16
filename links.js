@@ -32,10 +32,6 @@ const linkData = [
         url: 'https://ip.sb/'
       },
       {
-        name: 'ping',
-        url: 'https://www.itdog.cn/ping/'
-      },
-      {
         name: 'DNS',
         url: 'https://ipchaxun.com/'
       },
@@ -131,10 +127,6 @@ const linkData = [
       {
         name: 'gemini',
         url: 'https://gemini.google.com/'
-      },
-      {
-        name: 'github',
-        url: 'https://github.com/'
       },
       {
         name: 'gist',
@@ -275,6 +267,14 @@ const linkData = [
       {
         name: 'prisma',
         url: 'https://console.prisma.io/fz4gbcgd5uo0ge7zejrq91d6/dashboard'
+      },
+      {
+        name: 'hshipDE',
+        url: 'https://panel.host-ship.com/server/2defb33d'
+      },
+      {
+        name: 'katabFR',
+        url: 'https://control.katabump.com/server/2bedeedd'
       }
     ]
   },
@@ -310,10 +310,6 @@ const linkData = [
         url: 'http://www.souxue8.com/'
       },
       {
-        name: '文字替换',
-        url: 'https://www.md5.cn/tools/txtreplace/'
-      },
-      {
         name: '解密工具',
         url: 'https://www.sojson.com/encrypt/'
       },
@@ -336,6 +332,10 @@ const linkData = [
       {
         name: 'alist',
         url: 'http://alist.gibaoxi.cc.cd:8080/'
+      },
+      {
+        name: '懒人工具',
+        url: 'https://www.lanren-tools.com'
       }
     ]
   }
