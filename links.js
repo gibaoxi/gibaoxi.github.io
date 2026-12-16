@@ -241,11 +241,11 @@ const linkData = [
         url: 'https://freecloud.ltd/server/purchase_lxc'
       },
       {
-        name: 'de',
-        url: 'https://wispbyte.com/client/servers/121b8143/console'
+        name: 'wispbyteEU',
+        url: 'https://wispbyte.com/client/servers/e7a35a96/console'
       },
       {
-        name: 'us',
+        name: 'lunesUS',
         url: 'https://betadash.lunes.host/'
       },
       {
@@ -261,14 +261,6 @@ const linkData = [
         url: 'https://usw-1.sealos.io/'
       },
       {
-        name: 'kr',
-        url: 'https://hub.weirdhost.xyz/server/06a17033/'
-      },
-      {
-        name: 'de2',
-        url: 'https://client.falixnodes.net/server/2791368/console'
-      },
-      {
         name: '临时',
         url: 'https://22.do/zh/temporary-outlook'
       },
@@ -277,7 +269,7 @@ const linkData = [
         url: 'https://www.pixiv.net/discovery'
       },
       {
-        name: 'bhost',
+        name: 'bhostFL',
         url: 'https://bot-hosting.net/dash/deployments/aee3d1f6-c555-489b-b7a5-9c7763d6604a'
       },
       {
