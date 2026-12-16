@@ -275,6 +275,14 @@ const linkData = [
       {
         name: 'Pixiv',
         url: 'https://www.pixiv.net/discovery'
+      },
+      {
+        name: 'bhost',
+        url: 'https://bot-hosting.net/dash/deployments/aee3d1f6-c555-489b-b7a5-9c7763d6604a'
+      },
+      {
+        name: 'prisma',
+        url: 'https://console.prisma.io/fz4gbcgd5uo0ge7zejrq91d6/dashboard'
       }
     ]
   },
