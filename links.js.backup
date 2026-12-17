@@ -129,10 +129,6 @@ const linkData = [
         url: 'https://gemini.google.com/'
       },
       {
-        name: 'github',
-        url: 'https://github.com/'
-      },
-      {
         name: 'gist',
         url: 'https://gist.github.com/'
       },

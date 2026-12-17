@@ -275,6 +275,18 @@ const linkData = [
       {
         name: 'katabFR',
         url: 'https://control.katabump.com/server/2bedeedd'
+      },
+      {
+        name: 'enzonic',
+        url: 'https://deploy.enzonic.com/dashboard'
+      },
+      {
+        name: 'altare',
+        url: 'https://console.altare.gg/apps'
+      },
+      {
+        name: 'abastan',
+        url: 'https://dashboard.abasthan.com'
       }
     ]
   },
