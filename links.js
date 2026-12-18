@@ -177,10 +177,6 @@ const linkData = [
         url: 'https://dash.deno.com/projects'
       },
       {
-        name: 'replit',
-        url: 'https://replit.com/~'
-      },
-      {
         name: 'discord',
         url: 'https://discord.com/'
       },
@@ -287,6 +283,10 @@ const linkData = [
       {
         name: 'abastan',
         url: 'https://dashboard.abasthan.com'
+      },
+      {
+        name: 'cloady',
+        url: 'https://cloady.com/w/gibaoxi/uk1/production/a/yxfd'
       }
     ]
   },

@@ -177,10 +177,6 @@ const linkData = [
         url: 'https://dash.deno.com/projects'
       },
       {
-        name: 'replit',
-        url: 'https://replit.com/~'
-      },
-      {
         name: 'discord',
         url: 'https://discord.com/'
       },
@@ -275,6 +271,18 @@ const linkData = [
       {
         name: 'katabFR',
         url: 'https://control.katabump.com/server/2bedeedd'
+      },
+      {
+        name: 'enzonic',
+        url: 'https://deploy.enzonic.com/dashboard'
+      },
+      {
+        name: 'altare',
+        url: 'https://console.altare.gg/apps'
+      },
+      {
+        name: 'abastan',
+        url: 'https://dashboard.abasthan.com'
       }
     ]
   },
