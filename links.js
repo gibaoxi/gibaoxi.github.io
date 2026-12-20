@@ -185,10 +185,6 @@ const linkData = [
         url: 'https://my.dnshe.com/index.php?m=domain_hub'
       },
       {
-        name: 'netlib',
-        url: 'https://www.netlib.re/'
-      },
-      {
         name: 'TG',
         url: 'https://web.telegram.org/k/'
       },
@@ -279,10 +275,6 @@ const linkData = [
       {
         name: 'freedns',
         url: 'https://freedns.my/account/upgrade.php'
-      },
-      {
-        name: 'cloudnd',
-        url: 'https://www.cloudns.net/main/'
       },
       {
         name: 'cloudns',

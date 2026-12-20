@@ -281,7 +281,7 @@ const linkData = [
         url: 'https://freedns.my/account/upgrade.php'
       },
       {
-        name: 'cloudnd',
+        name: 'cloudns',
         url: 'https://www.cloudns.net/main/'
       }
     ]
