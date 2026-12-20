@@ -141,14 +141,6 @@ const linkData = [
         url: 'https://www.youtube.com/'
       },
       {
-        name: 'cloudns',
-        url: 'https://www.cloudns.net/main/'
-      },
-      {
-        name: 'desec',
-        url: 'https://desec.io/domains'
-      },
-      {
         name: 'OpenAI',
         url: 'https://chat.openai.com/#'
       },
@@ -273,10 +265,6 @@ const linkData = [
         url: 'https://control.katabump.com/server/2bedeedd'
       },
       {
-        name: 'enzonic',
-        url: 'https://deploy.enzonic.com/dashboard'
-      },
-      {
         name: 'altare',
         url: 'https://console.altare.gg/apps'
       },
@@ -287,6 +275,18 @@ const linkData = [
       {
         name: 'cloady',
         url: 'https://cloady.com/w/gibaoxi/uk1/production/a/yxfd'
+      },
+      {
+        name: 'freedns',
+        url: 'https://freedns.my/account/upgrade.php'
+      },
+      {
+        name: 'cloudnd',
+        url: 'https://www.cloudns.net/main/'
+      },
+      {
+        name: 'cloudns',
+        url: 'https://www.cloudns.net/main/'
       }
     ]
   },
