@@ -279,6 +279,14 @@ const linkData = [
       {
         name: 'cloudns',
         url: 'https://www.cloudns.net/main/'
+      },
+      {
+        name: 'orihostDE',
+        url: 'https://panel.orihost.com/server/f904afd1'
+      },
+      {
+        name: 'scloudDE',
+        url: 'https://dash.serverix.cloud/server/43ddaa34'
       }
     ]
   },
