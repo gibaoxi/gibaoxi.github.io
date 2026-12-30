@@ -330,8 +330,8 @@ const linkData = [
         url: 'https://chromewebstore.google.com/search/VPN?hl=zh-CN&_category=extensions'
       },
       {
-        name: 'tvbox',
-        url: 'https://xn--sss604efuw.top/'
+        name: 'ftp',
+        url: 'https://www.net2ftp.com/#'
       },
       {
         name: '路由器',
