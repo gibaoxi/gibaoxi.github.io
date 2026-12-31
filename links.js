@@ -165,8 +165,8 @@ const linkData = [
         url: 'https://www.runoob.com/w3cnote/python-pip-install-usage.html'
       },
       {
-        name: 'deno',
-        url: 'https://dash.deno.com/projects'
+        name: 'stackryze',
+        url: 'https://domain.stackryze.com/my-domains'
       },
       {
         name: 'discord',
@@ -238,7 +238,7 @@ const linkData = [
       },
       {
         name: '临时',
-        url: 'https://22.do/zh/temporary-outlook'
+        url: 'https://10minutemail.com/'
       },
       {
         name: 'Pixiv',
